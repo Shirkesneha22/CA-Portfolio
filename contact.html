@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Sharma & Associates, CA</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Sora:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top shadow-sm bg-white" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand text-primary" href="index.html">
+                <span class="fw-bold">Sharma & Associates, CA</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+                <a href="#contact-form" class="btn btn-primary ms-lg-3">Book Consultation</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header py-5 bg-light" style="margin-top: 80px;">
+        <div class="container py-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h1 class="fw-bold text-dark">Contact Us</h1>
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb mb-0">
+                            <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none">Home</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">Contact</li>
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Info Cards -->
+    <section class="contact-info py-5">
+        <div class="container py-lg-4">
+            <div class="row g-4 mb-5">
+                <div class="col-md-4">
+                    <div class="bg-white p-4 rounded-4 shadow-sm h-100 text-center border-top border-primary border-4">
+                        <div class="mb-4">
+                            <i class="bi bi-geo-alt fs-1 text-primary"></i>
+                        </div>
+                        <h4 class="fw-bold mb-2">Our Office</h4>
+                        <p class="text-muted">Plot No. 12, Sector 18, NOIDA, <br>Uttar Pradesh - 201301</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="bg-white p-4 rounded-4 shadow-sm h-100 text-center border-top border-primary border-4">
+                        <div class="mb-4">
+                            <i class="bi bi-telephone fs-1 text-primary"></i>
+                        </div>
+                        <h4 class="fw-bold mb-2">Phone Numbers</h4>
+                        <p class="text-muted">+91 98765 43210<br>+91 120 456 7890</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="bg-white p-4 rounded-4 shadow-sm h-100 text-center border-top border-primary border-4">
+                        <div class="mb-4">
+                            <i class="bi bi-envelope fs-1 text-primary"></i>
+                        </div>
+                        <h4 class="fw-bold mb-2">Email Support</h4>
+                        <p class="text-muted">info@sharmaca.in<br>support@sharmaca.in</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form & Map -->
+            <div class="row g-5 mt-5" id="contact-form">
+                <div class="col-lg-6">
+                    <div class="bg-white p-5 rounded-4 shadow-sm border border-light">
+                        <h2 class="fw-bold mb-4">Send us a Message</h2>
+                        <form action="#">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label">Name</label>
+                                    <input type="text" class="form-control" placeholder="Your Name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Phone</label>
+                                    <input type="tel" class="form-control" placeholder="Mobile Number" required>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Email Address</label>
+                                    <input type="email" class="form-control" placeholder="your@email.com" required>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Service Interested In</label>
+                                    <select class="form-select">
+                                        <option selected>Select Service</option>
+                                        <option>Income Tax</option>
+                                        <option>GST Compliance</option>
+                                        <option>Company Audit</option>
+                                        <option>Business Advisory</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Your Message</label>
+                                    <textarea class="form-control" rows="5" placeholder="Tell us about your requirements..."></textarea>
+                                </div>
+                                <div class="col-12 mt-4">
+                                    <button type="submit" class="btn btn-primary btn-lg w-100">Send Message</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-4">Find us on Google Maps</h2>
+                    <div class="map-responsive shadow-sm">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14008.204556434444!2d77.3194098921875!3d28.568266499999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce449ba38038d%3A0x67396a32a6ed822e!2sSector%2018%2C%20Noida%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1711678123456!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <div class="mt-4 p-4 bg-primary text-white rounded-4 shadow-lg text-center d-flex align-items-center justify-content-between">
+                        <div>
+                            <h5 class="mb-0 fw-bold">Need assistance right now?</h5>
+                            <p class="mb-0 opacity-75">Our WhatsApp support is 24/7 active.</p>
+                        </div>
+                        <a href="https://wa.me/919876543210" class="btn btn-light text-success fw-bold px-4 py-2" target="_blank">
+                            <i class="bi bi-whatsapp me-2"></i> WhatsApp CA
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <h4 class="text-white mb-4">Sharma & Associates, CA</h4>
+                    <p class="mb-4">Pioneering excellence in financial consultancy and taxation since 2018. We empower Indian businesses with robust compliance and strategic growth frameworks.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <h5 class="footer-heading">Quick Links</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="blog.html">Resources</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h5 class="footer-heading">Our Expertise</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="services.html">GST Compliance</a></li>
+                        <li><a href="services.html">Income Tax Planning</a></li>
+                        <li><a href="services.html">Statutory Audit</a></li>
+                        <li><a href="services.html">Corporate Law</a></li>
+                        <li><a href="services.html">Wealth Management</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h5 class="footer-heading">Reach Us</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li class="d-flex mb-3">
+                            <i class="bi bi-geo-alt-fill text-primary me-3 mt-1"></i>
+                            <span>Noida Sector-18, <br>Uttar Pradesh, 201301</span>
+                        </li>
+                        <li class="d-flex mb-3">
+                            <i class="bi bi-telephone-fill text-primary me-3 mt-1"></i>
+                            <span>+91 98765 43210</span>
+                        </li>
+                        <li class="d-flex mb-3">
+                            <i class="bi bi-envelope-fill text-primary me-3 mt-1"></i>
+                            <span>expert@sharmaca.in</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-5 mt-5 border-top border-secondary text-center">
+                <p class="mb-0">&copy; 2026 Sharma & Associates. Crafted for Growth. Member of <a href="https://www.icai.org/" target="_blank" class="text-white fw-bold">ICAI</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/919876543210" class="whatsapp-btn" target="_blank">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
