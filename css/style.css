@@ -131,6 +131,23 @@ section {
     color: var(--accent) !important;
 }
 
+/* --- Page Headers --- */
+.page-header {
+    padding: 60px 0;
+    margin-top: 80px;
+    background: var(--bg-light);
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.breadcrumb-item a {
+    color: var(--accent);
+    font-weight: 500;
+}
+
+.breadcrumb-item.active {
+    color: var(--text-muted);
+}
+
 /* --- Hero Section Redesign --- */
 .hero-section {
     position: relative;
@@ -379,9 +396,13 @@ section {
 .stat-number {
     font-size: 3.5rem;
     font-weight: 800;
-    color: var(--white);
     font-family: 'Sora', sans-serif;
     display: block;
+    color: var(--primary); /* Default for light background */
+}
+
+.stats-section .stat-number {
+    color: var(--white); /* Color for dark background */
 }
 
 .stat-label {
@@ -623,25 +644,224 @@ footer {
     transform: translateY(0);
 }
 
-/* Mobile Responsive Adjustments */
-@media (max-width: 991px) {
-    .hero-content h1 {
+/* --- Responsive Design Adjustments --- */
+
+@media (max-width: 1200px) {
+    .container {
+        max-width: 95%;
+    }
+    .hero-title {
         font-size: 3rem;
     }
-    section {
-        padding: 80px 0;
+    .card-1 {
+        left: -5%;
     }
-    .sticky-cta {
-        display: none;
+    .card-2 {
+        right: -5%;
     }
 }
 
-@media (max-width: 767px) {
-    .hero-content h1 {
+@media (max-width: 991px) {
+    section {
+        padding: 80px 0;
+    }
+    
+    .section-title {
+        margin-bottom: 50px;
+    }
+    
+    .navbar {
+        padding: 1rem 0;
+        background: var(--primary) !important;
+        box-shadow: var(--shadow-md);
+    }
+    
+    .navbar-brand {
+        color: var(--white) !important;
+    }
+
+    .navbar-toggler {
+        border-color: rgba(255, 255, 255, 0.5);
+        padding: 0.5rem;
+    }
+
+    .navbar-toggler-icon {
+        filter: invert(1);
+    }
+
+    .nav-link {
+        padding: 10px 0 !important;
+        margin: 0 !important;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .hero-section {
+        padding: 140px 0 80px;
+        text-align: center;
+        min-height: auto;
+    }
+
+    .hero-subtitle {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-actions {
+        justify-content: center;
+    }
+
+    .hero-image-col {
+        margin-top: 60px;
+    }
+
+    .hero-main-image {
+        max-width: 80%;
+        margin: 0 auto;
+    }
+
+    .card-1 {
+        left: 5%;
+        top: 10%;
+    }
+
+    .card-2 {
+        right: 5%;
+        bottom: 10%;
+    }
+
+    .stats-section {
+        margin: -40px 20px 0;
+    }
+
+    .glass-card {
+        padding: 30px 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-title {
         font-size: 2.5rem;
     }
-    .stats-section {
-        margin: 0;
-        border-radius: 0;
+
+    .stat-number {
+        font-size: 2.5rem;
     }
+
+    .section-title h2 {
+        font-size: 2rem;
+    }
+
+    .service-card {
+        padding: 40px 30px;
+    }
+
+    .stats-section {
+        border-radius: 30px;
+        padding: 60px 0;
+    }
+
+    .calendar-grid {
+        gap: 5px;
+    }
+
+    .calendar-day {
+        font-size: 0.8rem;
+    }
+
+    .sticky-cta {
+        display: none;
+    }
+
+    footer {
+        padding: 60px 0 40px;
+        text-align: center;
+    }
+
+    .footer-links li {
+        margin-bottom: 10px;
+    }
+
+    .social-icon {
+        margin: 0 6px 12px;
+    }
+
+    .list-unstyled.footer-links li.d-flex {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-title {
+        font-size: 2.2rem;
+    }
+
+    .hero-actions .btn {
+        width: 100%;
+    }
+
+    .hero-main-image {
+        max-width: 100%;
+    }
+
+    .floating-card {
+        padding: 12px;
+        font-size: 0.8rem;
+    }
+
+    .floating-card i {
+        font-size: 1.2rem;
+    }
+
+    .section-title h2 {
+        font-size: 1.8rem;
+    }
+
+    .stats-section {
+        margin: -30px 10px 0;
+        border-radius: 20px;
+    }
+
+    .stat-number {
+        font-size: 2rem;
+    }
+
+    .stat-label {
+        font-size: 0.75rem;
+    }
+
+    .service-card {
+        text-align: center;
+    }
+
+    .service-icon {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .glass-card {
+        padding: 25px 15px;
+    }
+
+    .whatsapp-btn {
+        width: 50px;
+        height: 50px;
+        font-size: 24px;
+        bottom: 20px;
+        right: 20px;
+    }
+}
+
+/* Fix for horizontal scroll on some devices */
+.row {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.container {
+    overflow: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
 }
